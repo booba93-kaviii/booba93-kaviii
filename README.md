@@ -1,39 +1,56 @@
-👋 Hi, I'm Boobasiri!
+<!-- PURPLE THEME GITHUB PROFILE README --><div align="center">💜 Hi there, I'm Boobasiri! 👋
 
-💻 Aspiring AI & Software Developer
+✨ AI & Software Development Enthusiast ✨
 
-Welcome to my GitHub profile! 🚀
+Building | Learning | Innovating
 
-I'm passionate about technology, programming, and building creative solutions to real-world problems.
+Welcome to my GitHub universe! 🚀
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=B388FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Exploring+Artificial+Intelligence;Learning+New+Technologies;Turning+Ideas+Into+Code" alt="Typing SVG" /></div>---
 
-🌟 About Me
+🌸 About Me
 
-- 🎓 Interested in Artificial Intelligence and Technology
-- 💡 Passionate about learning new technologies
-- 🚀 Exploring software development and AI
-- 🌱 Always learning and improving my skills
-
-🛠️ Technical Skills
-
-- Languages: Python, Java, C
-- Database: SQL
-- Interests: Artificial Intelligence, Machine Learning, Web Development
-
-🚀 My Goals
-
-- Build innovative projects
-- Improve my programming skills
-- Explore AI and Machine Learning
-- Contribute to open-source projects
-
-📫 Connect With Me
-
-- GitHub: "@booba93-kaviii" (https://github.com/booba93-kaviii)
+- 👩‍💻 Passionate about technology and innovation.
+- 🧠 Interested in Artificial Intelligence and Machine Learning.
+- 🌱 Continuously learning and improving my programming skills.
+- 🚀 Exploring software development and creative projects.
+- 💡 Believe in learning by building.
 
 ---
 
-⭐ Thanks for visiting my profile!
+💻 Tech Stack & Tools
 
-Keep Learning | Keep Building | Keep Growing 💜
+<div align="center"><img src="https://skillicons.dev/icons?i=python,java,c,mysql,html,css,git,github,vscode&theme=dark" /></div>---
+
+🚀 My Projects
+
+<div align="center">Project| Description
+🌟 More Coming Soon| Exciting projects are in progress!
+
+</div>---
+
+📊 GitHub Statistics
+
+<div align="center"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=booba93-kaviii&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC&text_color=FFFFFF" /><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=booba93-kaviii&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&text_color=FFFFFF" /><br/><img width="65%" src="https://streak-stats.demolab.com?user=booba93-kaviii&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=BB86FC&currStreakLabel=BB86FC" /></div>---
+
+🎯 My Goals
+
+- [ ] Build innovative AI projects.
+- [ ] Improve problem-solving skills.
+- [ ] Learn new programming technologies.
+- [ ] Contribute to open-source projects.
+- [ ] Create impactful real-world applications.
+
+---
+
+🌐 Connect With Me
+
+<div align="center"><a href="https://github.com/booba93-kaviii">
+<img src="https://img.shields.io/badge/GitHub-Profile-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
+</a></div>---
+
+<div align="center">💜 Thanks for visiting my profile!
+
+✨ Keep Learning | Keep Building | Keep Growing ✨
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=100&section=footer" width="100%" /></div>
