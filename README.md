@@ -52,9 +52,6 @@ An innovative AI-driven agricultural concept focused on helping farmers explore 
 
 </div>
 
-📊 GitHub Statistics
-
-<div align="center"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=booba93-kaviii&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC&text_color=FFFFFF" /><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=booba93-kaviii&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&text_color=FFFFFF" /><br/><img width="65%" src="https://streak-stats.demolab.com?user=booba93-kaviii&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=BB86FC&currStreakLabel=BB86FC" /></div>---
 
 🎯 My Goals
 
