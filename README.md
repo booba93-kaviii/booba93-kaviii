@@ -1,16 +1,39 @@
-## Hi there 👋
+👋 Hi, I'm Boobasiri!
 
-<!--
-**booba93-kaviii/booba93-kaviii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring AI & Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about technology, programming, and building creative solutions to real-world problems.
+
+---
+
+🌟 About Me
+
+- 🎓 Interested in Artificial Intelligence and Technology
+- 💡 Passionate about learning new technologies
+- 🚀 Exploring software development and AI
+- 🌱 Always learning and improving my skills
+
+🛠️ Technical Skills
+
+- Languages: Python, Java, C
+- Database: SQL
+- Interests: Artificial Intelligence, Machine Learning, Web Development
+
+🚀 My Goals
+
+- Build innovative projects
+- Improve my programming skills
+- Explore AI and Machine Learning
+- Contribute to open-source projects
+
+📫 Connect With Me
+
+- GitHub: "@booba93-kaviii" (https://github.com/booba93-kaviii)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+Keep Learning | Keep Building | Keep Growing 💜
