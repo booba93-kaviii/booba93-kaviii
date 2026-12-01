@@ -24,10 +24,33 @@ Welcome to my GitHub universe! 🚀
 
 🚀 My Projects
 
-<div align="center">Project| Description
-🌟 More Coming Soon| Exciting projects are in progress!
+---
+
+🚀 My Featured Projects
+
+<div align="center"><a href="https://github.com/booba93-kaviii/NEXOVA">
+  <img src="https://img.shields.io/badge/🚀_NEXOVA-View_Project-8A2BE2?style=for-the-badge" />
+</a><br/><br/>
+
+<a href="https://github.com/booba93-kaviii/FINDMATE_AI">
+  <img src="https://img.shields.io/badge/🤖_FINDMATE_AI-View_Project-8A2BE2?style=for-the-badge" />
+</a><br/><br/>
+
+🌾 UZHAVAN AI
+
+Empowering Agriculture Through Artificial Intelligence
+
+An innovative AI-driven agricultural concept focused on helping farmers explore smarter, technology-enabled farming solutions.
+
+<kbd>Artificial Intelligence</kbd> <kbd>Smart Agriculture</kbd> <kbd>Innovation</kbd>
+
+<br/><sup>✨ Upcoming Project</sup>
 
 </div>---
+
+<div align="center">💜 Turning Ideas Into Innovation!
+
+</div>
 
 📊 GitHub Statistics
 
